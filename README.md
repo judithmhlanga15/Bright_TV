@@ -143,6 +143,25 @@ BrightTV Viewership Analytics
 
 A data analytics case study focused on transforming subscriber and viewing-session data into actionable insights for Customer Value Management and subscription growth.
 
+Summary of Findings
+The initial exploration of the Bright TV dataset identified several areas for further investigation:
+- The dataset contains 5,375 user profile records and 10,000 viewership records.
+- Viewership data covers January to March 2016.
+- Five exact duplicate records were identified in the Viewership dataset.
+- Missing values were identified in several user profile fields.
+- Age records require validation, as some users have an age of 0 or above 100.
+- Differences between the two user identifier columns require further investigation.
+- Channel naming inconsistencies were also identified.
+The dataset provides an opportunity to explore channel popularity, audience demographics, viewing duration and peak viewing periods.
+
+Note: These are preliminary data-quality findings, not final business insights.
+Tools & Technologies
+- SQL: Data exploration, cleaning, querying and analysis.
+- Databricks: Data processing and analytical workflows.
+- Excel: Initial data inspection and validation.
+- Power BI: Dashboard development and data visualisation.
+- GitHub: Project documentation, version control and portfolio presentation.
+
 ⭐ Project Summary
 
 This project demonstrates the end-to-end analytics process:
